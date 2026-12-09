@@ -187,6 +187,7 @@ A curated list of awesome tools, platforms, products, and resources for Managed 
 - [MSP Marketing Edge Podcast](https://www.mspmarketingedge.com/podcast/) - Weekly show by Paul Green on winning new clients and growing MSP profit.
 - [MSPAlliance Podcast](https://mspalliance.com/podcast) - Podcasts on the global cloud and managed services profession.
 - [Shane McCaw](https://shanemccaw.com/) - Microsoft 365 and Copilot readiness writing for admins and MSPs: tenant governance, SharePoint oversharing, and migration lessons from large-scale deployments.
+
 ## Conferences & Events
 - [ChannelCon](https://channelcon.gtia.org/) - Annual conference for IT solution providers and MSPs, hosted by GTIA (formerly the CompTIA channel community).
 - [IT Nation Connect](https://itnation.connectwise.com/) - ConnectWise's annual MSP conference, part of its IT Nation community.
