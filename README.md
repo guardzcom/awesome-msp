@@ -54,6 +54,7 @@ A curated list of awesome tools, platforms, products, and resources for Managed 
 - [ConnectWise ScreenConnect](https://www.screenconnect.com/) - Remote support and access tool (formerly ConnectWise Control).
 - [Level](https://level.io/) - Flexible, intuitive, and secure remote monitoring and management (RMM) platform.
 - [LogMeIn Rescue](https://www.logmein.com/products/rescue) - Remote support platform with remote access, file transfer, and diagnostics, from GoTo.
+- [Nocto](https://nocto.ch/) - Remote monitoring and management (RMM) platform with remote command execution, device monitoring, and native MCP/AI integration.
 - [Splashtop](https://www.splashtop.com/) - Remote access and remote support software.
 - [TeamViewer](https://www.teamviewer.com/) - Remote access, control, and support across devices and platforms.
 
