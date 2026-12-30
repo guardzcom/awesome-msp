@@ -144,6 +144,7 @@ A curated list of awesome tools, platforms, products, and resources for Managed 
 - [Hudu](https://www.hudu.com/) - IT documentation and password management platform.
 - [IT Glue](https://www.itglue.com/) - IT documentation platform for MSPs, from Kaseya.
 - [ITFlow](https://itflow.org/) - Free, open-source IT documentation, ticketing, and billing for MSPs.
+- [Scanopy](https://scanopy.net/) - Open-source network documentation tool that scans client networks on a schedule and draws L2 and L3 maps.
 
 ## Automation
 - [Hatz AI](https://hatz.ai/) - AI platform that MSPs resell to small businesses, with agents and PSA and documentation integrations.
